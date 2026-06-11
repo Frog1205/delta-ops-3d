@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>三角洲行动 · DELTA OPS 3D</title>
+  <link rel="stylesheet" href="/src/ui/hud.css" />
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <!-- HUD -->
+  <div id="hud">
+    <div id="crosshair"><span class="h1"></span><span class="h2"></span><span class="v1"></span><span class="v2"></span></div>
+    <div id="hitmarker"><span class="a"></span><span class="b"></span><span class="c"></span><span class="d"></span></div>
+    <div id="damage-vignette"></div>
+    <div class="panel" id="health-panel">
+      <div id="hp-label">生命值 HEALTH</div>
+      <div id="hp-bar-wrap"><div id="hp-bar"></div></div>
+      <div id="hp-num">100</div>
+    </div>
+    <div class="panel" id="ammo-panel">
+      <div id="reload-hint"></div>
+      <div id="ammo-num">30 <small>/ 90</small></div>
+      <div id="weapon-name">M4A1 突击步枪</div>
+    </div>
+    <div class="panel" id="score-panel">
+      <div id="wave-label">第 1 波 · WAVE</div>
+      <div id="kills">击杀 0</div>
+    </div>
+  </div>
+
+  <!-- 主菜单 -->
+  <div class="screen" id="menu">
+    <h1>三角洲行动</h1>
+    <h2>DELTA OPS · 沙漠风暴</h2>
+    <div class="controls">
+      <div><b>W A S D</b>移动</div>
+      <div><b>鼠标</b>瞄准 / 左键射击</div>
+      <div><b>Shift</b>冲刺　<b>空格</b>跳跃</div>
+      <div><b>R</b>换弹</div>
+    </div>
+    <button class="btn" id="start-btn">开始任务</button>
+  </div>
+
+  <!-- 结算 -->
+  <div class="screen" id="gameover">
+    <h1>任务失败</h1>
+    <h2>MISSION FAILED</h2>
+    <div id="final-stats"></div>
+    <button class="btn" id="retry-btn">重新部署</button>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

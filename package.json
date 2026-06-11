@@ -1,0 +1,17 @@
+{
+  "name": "delta-ops-3d",
+  "version": "1.0.0",
+  "description": "三角洲行动 · 3D 第一人称射击游戏 (Three.js + Vite)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "three": "^0.165.0"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
